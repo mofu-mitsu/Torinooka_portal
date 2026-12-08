@@ -753,7 +753,7 @@ news:[
             "name": "きょう",
             "gender": "男子",
             "stage": "高等部",
-            "class": "H1-1",
+            "class": "H1-2",
             "motif": "猫",
             "birthday": "1/14",
             "bloodType": "AB",
