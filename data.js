@@ -6690,7 +6690,7 @@ news:[
     {
         "id": "rara",
         "fullName": "都鳥 楽々（ととり らら）",
-        "name": "楽々",
+        "name": "らら",
         "gender": "女子",
         "stage": "初等部",
         "class": "E-A",
@@ -7416,7 +7416,7 @@ news:[
     {
         "id": "kirise",
         "fullName": "踊場 喜里世（おどりば きりせ）",
-        "name": "喜里世",
+        "name": "きりせ",
         "gender": "男子",
         "stage": "専門科",
         "class": "teacher",
