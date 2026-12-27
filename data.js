@@ -851,7 +851,7 @@ news:[
             "birthday": "1/29",
             "bloodType": "AB",
             "mbti": "ISFJ",
-            "socio": "SEI",
+            "socio": "ESI",
             "ennea": "9w1",
             "hometown": "高知県",
             "description": "純情で控えめな熊男子。ゆず農家の息子。自信が持てず、周りの良さばかり目についてしまう。",
